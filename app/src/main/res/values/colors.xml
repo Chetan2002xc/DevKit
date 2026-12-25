@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_deep">#050816</color>
+    <color name="bg_mid">#0B1530</color>
+    <color name="bg_purple">#1A0F33</color>
+    <color name="card_bg">#101A33</color>
+    <color name="card_stroke">#27406B</color>
+    <color name="cyan_glow">#38BDF8</color>
+    <color name="teal_glow">#2DD4BF</color>
+    <color name="purple_glow">#A78BFA</color>
+    <color name="amber_glow">#FACC15</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+    <color name="chip_bg">#132347</color>
+    <color name="chip_selected">#1D4ED8</color>
+</resources>
